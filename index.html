@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173650">
+  <title>Controle do Churrasco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Controle do Churrasco</h1>
+        <div class="sub">Rateio e acompanhamento de pagamentos</div>
+      </header>
+
+      <div class="notice">
+        <strong>Premissas:</strong> comida R$ 80,00; salão R$ 10,00; chope R$ 770,00 entre 9 pessoas. Kemy não bebeu chope. Bianca não comeu carne e paga apenas salão. Alexandre paga somente chope. Luana não participa dos rateios.
+      </div>
+
+      <div class="summary">
+        <div><strong id="grandTotal">R$ 2.130,00</strong>Total geral</div>
+        <div><strong id="paidTotal">R$ 0,00</strong>Total pago</div>
+        <div><strong id="pendingTotal">R$ 2.130,00</strong>Total pendente</div>
+      </div>
+
+      <section>
+        <h2>Total por casal</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Casal</th>
+                <th class="money">Total</th>
+                <th class="check">PAGO</th>
+              </tr>
+            </thead>
+            <tbody id="payments"></tbody>
+          </table>
+        </div>
+
+        <div class="totals">
+          <div class="pill"><strong id="paidCount">0</strong> pagamentos recebidos</div>
+          <div class="pill"><strong id="pendingCount">9</strong> pagamentos pendentes</div>
+        </div>
+
+        <div class="actions">
+          <button class="primary" id="printBtn" type="button">Imprimir / salvar em PDF</button>
+          <button class="secondary" id="resetBtn" type="button">Limpar marcações</button>
+        </div>
+
+        <div class="foot">
+          As marcações ficam salvas neste navegador e neste dispositivo. Para sincronizar entre celulares e computadores, é necessário usar um banco de dados.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
